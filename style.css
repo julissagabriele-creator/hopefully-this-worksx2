@@ -1,0 +1,35 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+.hero {
+    background: #01437a;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+.cta {
+    display: inline-block;
+    margin-top: 20px;
+    background: #00b0f0;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.calculator-hero img {
+    display: block;
+    margin: 40px auto;
+    max-width: 80%;
+}
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+footer {
+    background: #f4f4f4;
+    padding: 20px;
+    text-align: center;
+}
